@@ -4,7 +4,10 @@
 
 Napiši program koji na osnovu uneta dva realna broja – dužine kateta pravouglog trougla a i b – izračunava i ispisuje njegovu površinu P.
 
-P=(a*b)/2
+$$
+P = \frac{a \cdot b}{2}
+$$
+
 
 ### Algoritamska šema
 
